@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Cal+Sans&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Rubik+Gemstones&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    margin: 0.5rem;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+    display: block;
+    justify-content: center;
+}
+main{
+    line-height: 5rem;
+    border: 2px solid #333; 
+    border-radius: 2rem;
+    margin:  0 auto 1rem;
+    max-width: 600px;
+}
+h2{
+    padding: 1rem;
+    background-color: gold;
+    border-radius: 2rem 2rem 0  0;
+}
+ul li{
+    border-top: 1px solid #333;  
+    list-style-type: none;
+    
+}
+li a{
+    display: block;
+}
+li a, li a:visited{
+    text-decoration: none;
+    color: black;
+}
+li a:hover, li a:focus{
+    background: #333;
+    color: whitesmoke;
+    cursor: pointer;
+    text-decoration: underline;
+}
+li:last-child a{
+    border-radius: 0 0 1.7rem 1.7rem;
+}
+
